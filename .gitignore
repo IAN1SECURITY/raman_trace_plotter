@@ -1,0 +1,4 @@
+example_output/
+analysis_plots/
+__pycache__/
+.DS_Store
